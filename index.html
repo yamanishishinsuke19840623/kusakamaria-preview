@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>日下まりあ | 下関を、もっと好きに。</title>
+<meta name="description" content="日下まりあ（くさか まりあ）。1999年生まれ、下関出身・唐戸地区在住。2027年1月 下関市議会議員選挙 立候補予定（無所属・新人）。">
+<meta property="og:title" content="日下まりあ | 下関を、もっと好きに。">
+<meta property="og:description" content="下関を好きだという気持ち、6割。好きになれない気持ち、4割。市民目線を、最前線に。">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Noto+Sans+JP:wght@400;500;700&family=Josefin+Sans:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf7f2; --ink:#1f2a33; --sub:#5b6670; --teal:#1f6e8c; --teal-dk:#175a74;
+  --orange:#e0913a; --peach:#f3d0a6; --line:#e9e2d8; --card:#fff; --pale:#edf3f5;
+  --note:#fdf1c9;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",sans-serif;line-height:1.9;font-size:16px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--teal)}
+.round{font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;letter-spacing:.04em}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.note{background:var(--note);padding:0 .3em;border-radius:3px;color:#8a5a00}
+.draft{background:var(--note);color:#8a5a00;text-align:center;font-size:14px;padding:10px 20px;line-height:1.7}
+header{border-bottom:1px solid var(--line)}
+header .wrap{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:22px;color:var(--ink);text-decoration:none}
+nav a{color:var(--sub);text-decoration:none;font-size:14px;margin-left:18px}
+@media(max-width:640px){nav{display:none}}
+section{padding:88px 0;border-bottom:1px solid var(--line)}
+section.nob{border-bottom:none}
+.eyebrow{font-family:"Josefin Sans",sans-serif;color:var(--orange);font-size:14px;letter-spacing:.18em;margin-bottom:6px}
+h2{font-size:28px;line-height:1.5;margin-bottom:28px}
+/* hero */
+.hero{padding:72px 0 96px}
+.badge{display:inline-block;border:1.5px solid var(--teal);border-radius:999px;padding:8px 18px;font-size:15px;color:var(--ink);line-height:1.7}
+.hero h1{font-size:46px;line-height:1.35;margin:56px 0 40px}
+.hero h1 em{font-style:normal;color:var(--teal);background:linear-gradient(transparent 62%,var(--peach) 62%,var(--peach) 92%,transparent 92%)}
+.name{display:flex;align-items:baseline;gap:20px;margin-bottom:12px}
+.name b{font-size:32px;letter-spacing:.12em}
+.name span{color:var(--sub);font-size:15px;letter-spacing:.1em}
+.lead{color:var(--sub);font-size:17px}
+.btns{display:flex;flex-wrap:wrap;gap:16px;margin:36px 0 56px}
+.btn{display:inline-block;border-radius:999px;padding:16px 30px;font-weight:700;text-decoration:none;border:1.5px solid var(--teal);font-size:16px;line-height:1.4}
+.btn.fill{background:var(--teal);color:#fff}
+.btn.out{background:transparent;color:var(--teal)}
+.btn.white{background:#fff;color:var(--teal-dk);border-color:#fff;font-size:18px;padding:18px 36px}
+.hero-photo{position:relative}
+.hero-photo::after{content:"";position:absolute;right:-24px;bottom:-24px;width:46%;height:42%;border:2px solid var(--orange);border-radius:28px;z-index:0}
+.hero-photo img{position:relative;z-index:1;border-radius:28px;width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 18px 40px rgba(31,42,51,.12)}
+@media(max-width:640px){.hero h1{font-size:40px}.hero-photo::after{right:-10px;bottom:-16px}}
+/* message */
+.big{font-size:26px;line-height:1.75;margin-bottom:28px}
+.big em{font-style:normal;color:var(--teal);font-size:34px}
+.msg p{margin-bottom:22px;font-size:17px}
+details{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 28px;margin-top:40px}
+summary{color:var(--teal);font-weight:700;cursor:pointer;font-size:17px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"\25B6";font-size:.8em;margin-right:.6em;display:inline-block;transition:transform .2s}
+details[open] summary::before{transform:rotate(90deg)}
+details .body{margin-top:18px;color:var(--sub);font-size:16px}
+/* keyword */
+.kw{background:var(--pale);border-radius:32px;padding:56px 32px;text-align:center}
+.kw h3{font-size:42px;color:var(--teal);margin:4px 0 26px}
+.kw p{max-width:30em;margin:0 auto;font-size:17px}
+.band{position:relative;margin-top:88px;height:min(72vw,520px);overflow:hidden}
+.band img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.band p{position:absolute;left:0;right:0;bottom:28px;text-align:center;color:#fff;font-size:28px;text-shadow:0 2px 14px rgba(0,0,0,.5);padding:0 20px;line-height:1.5}
+.band::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(20,40,55,.55))}
+.band p{z-index:2}
+/* profile */
+.profile-photo{border-radius:28px;width:100%;max-width:440px;aspect-ratio:4/5;object-fit:cover;margin-bottom:44px}
+h3.h{font-size:19px;margin:44px 0 18px}
+.timeline{list-style:none;border-left:3px solid var(--line);margin-left:6px;padding-left:28px}
+.timeline li{position:relative;margin-bottom:26px;font-size:17px;line-height:1.8}
+.timeline li::before{content:"";position:absolute;left:-37px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--teal)}
+.timeline b{display:block;color:var(--teal-dk);font-size:15px}
+.now{font-size:18px;line-height:1.9}
+.now-sub{color:var(--sub);font-size:15px;margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 20px;font-size:15px;line-height:1.6}
+.gallery{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.gallery img{border-radius:24px;width:100%;aspect-ratio:1/1;object-fit:cover}
+.gallery img.wide{grid-column:1/-1;aspect-ratio:3/2}
+/* media */
+.mcard{display:flex;gap:22px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;margin-bottom:16px}
+.tag{flex:none;align-self:flex-start;background:var(--pale);color:var(--teal-dk);font-weight:700;font-size:14px;border-radius:999px;padding:4px 16px}
+.mcard h4{font-size:17px;line-height:1.7}
+.mcard p{color:var(--sub);font-size:15px;margin-top:6px}
+.small{color:var(--sub);font-size:13px}
+/* fist */
+.fist{position:relative;height:min(110vw,640px);overflow:hidden;background:#7fb6e3}
+.fist img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.fist::after{content:"";position:absolute;inset:auto 0 0 0;height:50%;background:linear-gradient(transparent,rgba(20,45,70,.7))}
+.fist p{position:absolute;z-index:2;left:0;right:0;bottom:56px;text-align:center;color:#fff;font-size:30px;padding:0 20px}
+/* themes */
+.theme{background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;margin-bottom:28px}
+.theme img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.theme .tx{padding:34px 36px 38px}
+.theme .no{font-family:"Josefin Sans",sans-serif;color:var(--orange);letter-spacing:.12em;font-size:15px}
+.theme h3{font-size:24px;margin:6px 0 14px}
+.theme .num{font-family:"M PLUS Rounded 1c",sans-serif;font-weight:800;color:var(--teal);font-size:34px;line-height:1.2}
+.theme .cap{color:var(--sub);font-size:13px;line-height:1.5;margin-bottom:16px}
+.theme p.d{font-size:17px}
+/* hibi */
+.hibi-photo{border-radius:28px;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;margin-bottom:40px}
+blockquote{border-left:4px solid var(--orange);padding:4px 0 4px 24px;margin:26px 0 34px;font-weight:700;font-size:17px;line-height:2}
+/* supporters */
+.sup{background:linear-gradient(170deg,#2e7d98,#155a73);border-radius:32px;padding:56px 36px 60px;text-align:center;color:#fff}
+.sup img{border-radius:26px;width:100%;max-width:400px;margin:0 auto 44px;aspect-ratio:4/5;object-fit:cover}
+.sup .eyebrow{color:#f3c98f}
+.sup h2{font-size:30px;margin-bottom:22px}
+.sup p{font-size:17px;max-width:24em;margin:0 auto}
+.sup .note{display:inline-block;margin-top:12px;font-size:14px}
+footer{padding:72px 20px 56px;text-align:center;font-size:15px;color:var(--sub)}
+footer .links a{margin:0 8px}
+footer .links{margin-bottom:18px}
+@media(max-width:640px){
+  h2{font-size:24px} .big{font-size:22px} .big em{font-size:30px}
+  .kw h3{font-size:36px} .theme .tx{padding:28px 26px 32px} .mcard{flex-direction:row;gap:16px;padding:22px}
+  section{padding:72px 0}
+  .theme .num{font-size:28px} .band p{font-size:21px} .fist p{font-size:24px}
+  .sup{padding:44px 22px 48px} .sup h2{font-size:23px} .sup p{font-size:15px}
+  .btn.white{font-size:16px;padding:16px 24px}
+  .btns{gap:12px} .btn{padding:14px 22px;font-size:15px}
+}
+</style>
+</head>
+<body>
+
+<div class="draft">下書き版：プロフィール・政策はたたき台資料から作っています。ご本人の確認後に公開します。</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo round" href="#top">日下まりあ</a>
+    <nav><a href="#message">ご報告</a><a href="#profile">プロフィール</a><a href="#themes">5つのテーマ</a><a href="#supporters">サポーター</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <span class="badge">2027年1月 下関市議会議員選挙 立候補予定（無所属・新人）</span>
+    <h1 class="round">下関を、<br><em>もっと好きに。</em></h1>
+    <div class="name round"><b>日下まりあ</b><span>くさか まりあ</span></div>
+    <p class="lead">1999年生まれ27歳、下関出身・唐戸地区在住。無所属・新人です。<br>このまちでの暮らしを、もっとちゃんと好きになっていたい。</p>
+    <div class="btns">
+      <a class="btn fill" href="#message">ご報告を読む</a>
+      <a class="btn out" href="#supporters">サポーターになる</a>
+    </div>
+    <div class="hero-photo"><img src="img/hero.jpg" alt="日下まりあ"></div>
+  </div>
+</section>
+
+<section id="message" class="msg">
+  <div class="wrap">
+    <div class="eyebrow">MESSAGE</div>
+    <h2 class="round">挑戦についてのご報告</h2>
+    <p class="big round">下関を好きだという気持ち、<em>6割</em>。<br>好きになれない気持ち、<em>4割</em>。</p>
+    <p>Uターンして4年半。「自分たちのまちは、自分たちでつくる」と、下関の日常を面白がり、地域を活かしているひとたちに出会いました。高校卒業までには知り得なかった下関に何度も出会い、「下関って案外面白い。」と思えるようになりました。</p>
+    <p>一方で、若者は出ていく。百貨店は閉まる。終バスは早まる。</p>
+    <p>行政と市民の橋渡しがしたいです。まちを良くしたいという、本当は同じはずの想いを一つにしたいです。市議会議員であろうが、一市民。市民目線を最前線に届けたいです。</p>
+    <details>
+      <summary>ご報告の全文を読む（2026年10月30日）</summary>
+      <div class="body"><span class="note">【要確認】ご報告の全文（ご本人原稿）をここに掲載します</span></div>
+    </details>
+  </div>
+</section>
+
+<section class="nob" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="kw">
+      <div class="eyebrow">KEYWORD</div>
+      <h3 class="round">まち肯定感</h3>
+      <p>ここで暮らしてよかった。ここにいる自分が好きだ。そう思える感覚のこと。一人ひとりが自分の言葉でまちを語れる状態を目指して、仕事と日々の活動の両方から、地域とひとをつなぐ取り組みを続けています。</p>
+    </div>
+  </div>
+  <div class="band">
+    <img src="img/band.jpg" alt="唐戸の歩道橋で笑う日下まりあ">
+    <p class="round">ここで暮らしてよかった、を増やします。</p>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="eyebrow">PROFILE</div>
+    <h2 class="round">プロフィール</h2>
+    <img class="profile-photo" src="img/profile.jpg" alt="日下まりあ 全身">
+
+    <h3 class="h">あゆみ</h3>
+    <ul class="timeline">
+      <li><b>1999年</b>下関市に生まれる</li>
+      <li><b>2006年</b>天使幼稚園 卒園</li>
+      <li><b>2012年</b>生野小学校 卒業</li>
+      <li><b>2015年</b>梅光学院中学校 卒業（男女共学1期生。中3で生徒会長）</li>
+      <li><b>2018年</b>梅光学院高等学校 卒業（高3で生徒会長。ハンドベル部・イングリッシュ部）</li>
+      <li><b>大学時代</b>兵庫県三田市でコミュニティデザインや都市計画を学ぶ。山口県庁インターンシップ、コロナ禍の長期帰省で下関のスタートアップ拠点「JOIN083」に関わり始め、地元に関わるきっかけに</li>
+      <li><b>2022年</b>関西学院大学 総合政策学部 メディア情報学科 卒業。下関へUターン</li>
+      <li><b>2022年10月</b>株式会社リージョナルマネジメント 入社。地元企業と大学生の交流機会の創出、創業・移住支援、リノベーションまちづくり、イベントの企画運営など、公民連携事業に携わる</li>
+      <li><b>2024年</b>下関市立大学大学院 経済学研究科 修了（経済学修士）。教育経済学を専攻し、大学生が地域の企業や行政と協働するPBL（課題解決型学習）を研究</li>
+      <li><b>2024年</b>「日々下関」始動。下関市第3次総合計画 審議委員</li>
+      <li><b>2025年3月</b>株式会社リージョナルマネジメント 退社</li>
+      <li><b>2025年4月</b>「日々企画」として独立・開業</li>
+    </ul>
+
+    <h3 class="h">いま</h3>
+    <p class="now">「日々企画」代表・フリーディレクター。<br>ローカルメディア・プロジェクト「日々下関」主宰・編集。</p>
+    <p class="now-sub">プロジェクトの企画・進行管理、イベント運営、取材・執筆・撮影、広報、グラフィックレコーディング、登壇・講演などを複合的に担っています。</p>
+
+    <h3 class="h">主な活動</h3>
+    <div class="chips">
+      <span class="chip">「日々下関」主宰・編集</span>
+      <span class="chip">梓書店の運営協力・移動販売「BOOKSTAND AZUSA」</span>
+      <span class="chip">TipTie 実行委員会</span>
+      <span class="chip">関門カイギ 実行委員会</span>
+      <span class="chip">グリーンバード下関チーム 副リーダー</span>
+      <span class="chip">下関市100人カイギ 実行委員</span>
+    </div>
+
+    <h3 class="h">市の計画づくりにも</h3>
+    <div class="chips"><span class="chip">下関市第3次総合計画 審議委員（2024年）</span></div>
+    <p class="now-sub" style="margin-top:18px">審議委員を務めたことで、パブリックコメント（パブコメ）に強い関心を持つようになりました。会社員時代に行政と仕事をしてきた経験で、市の動きへの解像度が上がったと思っています。</p>
+
+    <div class="btns" style="margin-bottom:0"><a class="btn out" href="#" title="【要確認】noteのURL">詳しい自己紹介を読む（note）</a></div>
+
+    <div class="gallery">
+      <img class="wide" src="img/post.jpg" alt="ふくポストの横で">
+      <img src="img/sub1.jpg" alt="日下まりあ">
+      <img src="img/sub2.jpg" alt="日下まりあ">
+    </div>
+  </div>
+</section>
+
+<section id="media" class="nob">
+  <div class="wrap">
+    <div class="eyebrow">MEDIA</div>
+    <h2 class="round">講演・メディア掲載</h2>
+    <div class="mcard"><span class="tag">2023</span><div><h4>民間放送教育協会主催　テレビのチカラ 中部・北陸・関・中国地区大会 2023 山口</h4><p>パネリスト</p></div></div>
+    <div class="mcard"><span class="tag">新聞</span><div><h4>毎日新聞「“下関愛”広げたい　会社員で市の総合計画審委員・日下まりあさん　日常風景や情報、SNS発信　／山口」</h4><p>掲載</p></div></div>
+    <div class="mcard"><span class="tag">2024.11</span><div><h4>月刊事業構想 2024年11月号</h4><p>学生と地元企業による共創コミュニティ「YAMAGUCHIEERS!!」企画主導（初年度立ち上げ）</p></div></div>
+    <div class="mcard"><span class="tag">2025春</span><div><h4>山口新聞 リレーエッセイ「東流西流」</h4><p>執筆</p></div></div>
+    <div class="mcard"><span class="tag">冊子</span><div><h4>山口フィナンシャルグループ ブランドコミュニケーションブック「YMfg」vol.14</h4><p>「５つの顔で下関を束ねる 日下まりあの街づくり」</p></div></div>
+    <p class="small" style="margin-top:20px">ほか</p>
+  </div>
+</section>
+
+<div class="fist">
+  <img src="img/fist.jpg" alt="青空に突き上げた拳">
+  <p class="round">市民目線を、最前線に。</p>
+</div>
+
+<section id="themes">
+  <div class="wrap">
+    <div class="eyebrow">5 THEMES</div>
+    <h2 class="round">日下まりあの5つのテーマ</h2>
+
+    <div class="theme"><img src="img/t1.jpg" alt=""><div class="tx">
+      <div class="no">THEME 01</div><h3 class="round">若者が出ていかないまち</h3>
+      <div class="num">年1,200〜1,500人</div><div class="cap">近年の転出超過（転出が転入を上回る人数）</div>
+      <p class="d">Uターン相談と仕事のマッチングを一体で。市の「若者の社会減ゼロ」目標を前に進めます。</p></div></div>
+
+    <div class="theme"><img src="img/t2.jpg" alt=""><div class="tx">
+      <div class="no">THEME 02</div><h3 class="round">市政の見える化</h3>
+      <div class="num">約20%</div><div class="cap">2023年市議選・20代の投票率</div>
+      <p class="d">パブリックコメントと議会の発信を、もっと分かりやすく。まず「見える」ことから、参加は始まります。</p></div></div>
+
+    <div class="theme"><img src="img/t3.jpg" alt=""><div class="tx">
+      <div class="no">THEME 03</div><h3 class="round">空き家を「場」に変える</h3>
+      <div class="num">26,490戸・19.1%</div><div class="cap">市内の空き家数と空き家率（2023年住宅・土地統計調査）</div>
+      <p class="d">残置物の課題を解決し、創業・移住とのマッチングで、空き家を次の挑戦の舞台に。</p></div></div>
+
+    <div class="theme"><img src="img/t4.jpg" alt=""><div class="tx">
+      <div class="no">THEME 04</div><h3 class="round">生活交通を守る</h3>
+      <div class="num">263人 → 229人</div><div class="cap">サンデン交通の運転手数（2019年→2024年）</div>
+      <p class="d">「終バスが早まる」現実に、利用者目線の点検を。車がなくても暮らせる安心を。</p></div></div>
+
+    <div class="theme"><img src="img/t5.jpg" alt=""><div class="tx">
+      <div class="no">THEME 05</div><h3 class="round">教育 × 地域</h3>
+      <p class="d">子どもたちが地域の大人と出会い、このまちを自信を持って語れるように。学校の探究学習と、地域の事業者・人をつなぎます。</p></div></div>
+
+    <p class="small">数字は2026年11月時点の公開データ（下関市資料、総務省「住宅・土地統計調査」、市報しものせき等）によります。<span class="note">出典の表記は公開前に確定</span></p>
+  </div>
+</section>
+
+<section id="hibi">
+  <div class="wrap">
+    <img class="hibi-photo" src="img/hibi.jpg" alt="公園の手すりにもたれる日下まりあ">
+    <div class="eyebrow">HIBI SHIMONOSEKI</div>
+    <h2 class="round">「日々下関」</h2>
+    <p style="font-size:17px">2024年に始動したローカルメディア・プロジェクト。<b>「下関の日常を考え旅する」</b>をテーマに、身近な場所や風景、人、出来事を発信し、下関のことを話題にする、考えることに重きを置いています。</p>
+    <blockquote>「これまでの活動や想いは、選挙があってもなくても変わりません。『日々下関』はライフワークです。これからも、もっと、下関のことを話していきましょう！」</blockquote>
+    <a class="btn out" href="https://www.instagram.com/hibishimonoseki/" target="_blank" rel="noopener">Instagram @hibishimonoseki</a>
+  </div>
+</section>
+
+<section id="supporters" class="nob">
+  <div class="wrap">
+    <div class="sup">
+      <img src="img/supporters.jpg" alt="手を振る日下まりあ">
+      <div class="eyebrow">SUPPORTERS</div>
+      <h2 class="round">日下まりあサポーター会</h2>
+      <p>日下まりあの活動を応援してくださる方を募集しています。<br>入会は申込書、またはSNSのDMから。<br>本人への励ましの声が、何よりの力になります。</p>
+      <div style="margin-top:36px"><a class="btn white" href="https://www.instagram.com/hibishimonoseki/" target="_blank" rel="noopener">InstagramのDMで連絡する</a></div>
+      <span class="note">申込フォーム・事務局連絡先は確定後に掲載</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="links">
+    <a href="#" title="【要確認】日下まりあ個人InstagramのURL">Instagram（日下まりあ）</a>
+    <a href="https://www.instagram.com/hibishimonoseki/" target="_blank" rel="noopener">Instagram（日々下関）</a>
+    <a href="#" title="【要確認】noteのURL">note</a>
+  </div>
+  <p>発行：日下まりあサポーター会　<span class="note">事務局連絡先（確定後記載）</span></p>
+  <p>&copy; 日下まりあ</p>
+</footer>
+</body>
+</html>
