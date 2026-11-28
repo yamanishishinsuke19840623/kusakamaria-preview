@@ -112,6 +112,18 @@ h3.h{font-size:19px;margin:44px 0 18px}
 .theme .src a{color:var(--sub)}
 /* hibi */
 .hibi-photo{border-radius:28px;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;margin-bottom:40px}
+.hibi-head{display:flex;align-items:center;gap:22px;margin-bottom:28px}
+.hibi-head h2{margin-bottom:0}
+.hibi-logo{width:96px;height:96px;flex:none;background:#fff;border:1px solid var(--line);border-radius:50%;padding:14px;object-fit:contain}
+.acts{margin-top:56px}
+.acts h3{font-size:19px;margin-bottom:18px}
+.act-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.act-grid figure{margin:0}
+.act-grid img{border-radius:20px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.act-grid figure.wide{grid-column:1/-1}
+.act-grid figure.wide img{aspect-ratio:16/9}
+.act-grid figcaption{color:var(--sub);font-size:13px;line-height:1.6;margin-top:8px}
+@media(max-width:640px){.hibi-logo{width:76px;height:76px}.act-grid{gap:12px}.act-grid img{border-radius:16px}}
 blockquote{border-left:4px solid var(--orange);padding:4px 0 4px 24px;margin:26px 0 34px;font-weight:700;font-size:17px;line-height:2}
 /* supporters */
 .sup{background:linear-gradient(170deg,#2e7d98,#155a73);border-radius:32px;padding:56px 36px 60px;text-align:center;color:#fff}
@@ -297,11 +309,30 @@ footer .links{margin-bottom:18px}
 <section id="hibi">
   <div class="wrap">
     <img class="hibi-photo" src="img/hibi.jpg" alt="公園の手すりにもたれる日下まりあ">
-    <div class="eyebrow">HIBI SHIMONOSEKI</div>
-    <h2 class="round">「日々下関」</h2>
+    <div class="hibi-head">
+      <img class="hibi-logo" src="img/hibi-logo.png" alt="日々下関 ロゴ">
+      <div>
+        <div class="eyebrow">HIBI SHIMONOSEKI</div>
+        <h2 class="round">「日々下関」</h2>
+      </div>
+    </div>
     <p style="font-size:17px">2024年に始動したローカルメディア・プロジェクト。<b>「下関の日常を考え旅する」</b>をテーマに、身近な場所や風景、人、出来事を発信し、下関のことを話題にする、考えることに重きを置いています。</p>
     <blockquote>「これまでの活動や想いは、選挙があってもなくても変わりません。『日々下関』はライフワークです。これからも、もっと、下関のことを話していきましょう！」</blockquote>
     <a class="btn out" href="https://www.instagram.com/hibishimonoseki/" target="_blank" rel="noopener">Instagram @hibishimonoseki</a>
+
+    <div class="acts">
+      <h3 class="round">これまでの活動から</h3>
+      <div class="act-grid">
+        <figure class="wide"><img src="img/act1.jpg" alt="緑のビブスを着て商店街を清掃しながら歩く日下まりあ" loading="lazy"><figcaption>まちの清掃活動（green bird）</figcaption></figure>
+        <figure><img src="img/act2.jpg" alt="マイクを持ってトークする日下まりあ" loading="lazy"><figcaption>green bird キックオフでのトーク</figcaption></figure>
+        <figure><img src="img/act3.jpg" alt="ワークショップの意見をまとめたグラフィックレコーディング" loading="lazy"><figcaption>まちを語るワークショップ</figcaption></figure>
+        <figure><img src="img/act4.jpg" alt="会場で講演する日下まりあ" loading="lazy"><figcaption>講演・登壇</figcaption></figure>
+        <figure><img src="img/act5.jpg" alt="ステージでマイクを持ち話す日下まりあ" loading="lazy"><figcaption>イベントでのステージ</figcaption></figure>
+        <figure><img src="img/act6.jpg" alt="紅葉の公園で開かれたマルシェに立つ日下まりあ" loading="lazy"><figcaption>まちのマルシェ・イベント</figcaption></figure>
+        <figure><img src="img/act7.jpg" alt="公園で本の出店をする日下まりあ" loading="lazy"><figcaption>公園での出店</figcaption></figure>
+        <figure class="wide"><img src="img/act8.jpg" alt="清掃活動のあとの集合写真" loading="lazy"><figcaption>清掃活動の仲間と</figcaption></figure>
+      </div>
+    </div>
   </div>
 </section>
 
