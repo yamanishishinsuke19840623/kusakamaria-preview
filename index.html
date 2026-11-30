@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>日下まりあ | 下関を、もっと好きに。</title>
+<title>日下まりあ | 下関が、もっと好きに！</title>
 <meta name="description" content="日下まりあ（くさか まりあ）。1999年生まれ、下関出身・唐戸地区在住。2027年1月 下関市議会議員選挙 立候補予定（無所属・新人）。">
-<meta property="og:title" content="日下まりあ | 下関を、もっと好きに。">
+<meta property="og:title" content="日下まりあ | 下関が、もっと好きに！">
 <meta property="og:description" content="下関を好きだという気持ち、6割。好きになれない気持ち、4割。市民目線を、最前線に。">
 <meta property="og:image" content="img/hero.jpg">
 <meta property="og:type" content="website">
@@ -86,6 +86,7 @@ h3.h{font-size:19px;margin:44px 0 18px}
 .now{font-size:18px;line-height:1.9}
 .now-sub{color:var(--sub);font-size:15px;margin-top:10px}
 .chips{display:flex;flex-wrap:wrap;gap:12px}
+a.chip{color:var(--teal-dk);text-decoration:none}a.chip::after{content:"";display:inline-block;width:.45em;height:.45em;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);margin-left:.5em;vertical-align:.1em}
 .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 20px;font-size:15px;line-height:1.6}
 .gallery{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .gallery img{border-radius:24px;width:100%;aspect-ratio:1/1;object-fit:cover}
@@ -98,6 +99,7 @@ h3.h{font-size:19px;margin:44px 0 18px}
 /* media */
 .mcard{display:flex;gap:22px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;margin-bottom:16px}
 .tag{flex:none;align-self:flex-start;background:var(--pale);color:var(--teal-dk);font-weight:700;font-size:14px;border-radius:999px;padding:4px 16px}
+a.mcard{color:inherit;text-decoration:none}a.mcard:hover{border-color:var(--teal)}.mcard p.mlink{color:var(--teal-dk);font-weight:700;font-size:14px}.mcard p.mlink::after{content:"";display:inline-block;width:.45em;height:.45em;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);margin-left:.4em;vertical-align:.1em}
 .mcard h4{font-size:17px;line-height:1.7}
 .mcard p{color:var(--sub);font-size:15px;margin-top:6px}
 .small{color:var(--sub);font-size:13px}
@@ -158,7 +160,7 @@ footer .links a{margin:0 8px}
 footer .links{margin-bottom:18px}
 @media(max-width:640px){
   h2{font-size:24px} .big{font-size:22px} .big em{font-size:30px}
-  .kw h3{font-size:36px} .theme .tx{padding:28px 26px 32px} .mcard{flex-direction:row;gap:16px;padding:22px}
+  .kw h3{font-size:36px} .theme .tx{padding:28px 26px 32px} .mcard{flex-direction:column;gap:10px;padding:22px}
   section{padding:72px 0}
   .theme .num{font-size:28px} .band p{font-size:21px} .fist p{font-size:24px}
   .sup{padding:44px 22px 48px} .sup h2{font-size:23px} .sup p{font-size:15px}
@@ -182,12 +184,12 @@ footer .links{margin-bottom:18px}
 <section class="hero">
   <div class="wrap">
     <span class="badge">2027年1月 下関市議会議員選挙 立候補予定（無所属・新人）</span>
-    <h1 class="round">下関を、<br><em>もっと好きに。</em></h1>
+    <h1 class="round">下関が、<br><em>もっと好きに！</em></h1>
     <div class="name round"><b>日下まりあ</b><span>くさか まりあ</span></div>
-    <p class="lead">1999年生まれ27歳、下関出身・唐戸地区在住。無所属・新人です。<br>このまちでの暮らしを、もっとちゃんと好きになっていたい。<br>このまちでの暮らしを、一人ひとりが「もっと好き」でいられるために。</p>
+    <p class="lead">1999年生まれ27歳、下関出身・唐戸地区在住。無所属・新人です。<br>このまちでの暮らしを、一人ひとりが「もっと好き」でいられるために。<br>若者の声をつなぎ、等身大で動きます！</p>
     <div class="btns">
       <a class="btn fill" href="#message">ご報告を読む</a>
-      <a class="btn out" href="#supporters">サポーターになる</a>
+      <a class="btn out" href="#supporters">案内を受ける・活動に協力する</a>
     </div>
     <div class="hero-photo"><img src="img/hero.jpg" alt="日下まりあ"></div>
   </div>
@@ -196,7 +198,7 @@ footer .links{margin-bottom:18px}
 <section id="message" class="msg">
   <div class="wrap">
     <div class="eyebrow">MESSAGE</div>
-    <h2 class="round">挑戦についてのご報告</h2>
+    <h2 class="round">日下まりあから挑戦についてのご報告</h2>
     <p class="big round">若者だってまちづくりに携わっていい。<br>みんなで下関を<em>前向きに</em>動かしていく。</p>
     <p>Uターンして4年半。「自分たちのまちは、自分たちでつくる」と、下関の日常を面白がり、地域を活かしているひとたちにたくさん出会いました。高校卒業までには知り得なかった下関に何度も出会い、「下関って案外面白い。」と思えるようになりました。</p>
     <p>一方で、若者は出ていく。百貨店は閉まる。終バスは早まる。<br>「下関なんて、どうせ」という考え方が根付いてしまっていることも実感します。</p>
@@ -248,7 +250,7 @@ footer .links{margin-bottom:18px}
 <section id="profile">
   <div class="wrap">
     <div class="eyebrow">PROFILE</div>
-    <h2 class="round">プロフィール</h2>
+    <h2 class="round">日下まりあのプロフィール</h2>
     <img class="profile-photo" src="img/profile.jpg" alt="日下まりあ 全身">
 
     <h3 class="h">あゆみ</h3>
@@ -258,7 +260,7 @@ footer .links{margin-bottom:18px}
       <li><b>2012年</b>生野小学校 卒業</li>
       <li><b>2015年</b>梅光学院中学校 卒業（男女共学1期生。中3で生徒会長）</li>
       <li><b>2018年</b>梅光学院高等学校 卒業（高3で生徒会長。ハンドベル部・イングリッシュ部）</li>
-      <li><b>大学時代</b>大学進学で、兵庫県三田市へ転居。コミュニティデザインや都市計画を学ぶ。主な研究課題は学内防災。山口県庁インターンシップ、コロナ禍の長期帰省期間に、下関のスタートアップ拠点「JOIN083」に関わり始めたこと（恩師・北尾さんとの再会）が、地元に関わるきっかけに</li>
+      <li><b>大学時代</b>大学進学で、兵庫県三田市へ転居。コミュニティデザインや都市計画を学ぶ。主な研究課題は学内防災。山口県庁インターンシップ、コロナ禍の長期帰省期間に、下関のスタートアップ拠点「JOIN083」に関わり始めたこと（恩師・北尾洋二さんとの再会）が、地元に関わるきっかけに</li>
       <li><b>2022年</b>関西学院大学 総合政策学部 メディア情報学科 卒業。下関へUターンし、下関市立大学大学院へ入学</li>
       <li><b>2022年10月</b>大学院に在籍しながら、株式会社リージョナルマネジメント 入社。地元企業と学生の交流機会の創出、創業・移住支援、リノベーションまちづくり、地域情報発信やイベントの企画運営など、公民連携事業に携わる。事業構想大学大学院 下関事業構想プロジェクト研究 修了</li>
       <li><b>2024年</b>下関市立大学大学院 経済学研究科 修了（経済学修士）。教育経済学を専攻し、大学生が地域の企業や行政と協働するPBL（課題解決型学習）を研究</li>
@@ -274,10 +276,10 @@ footer .links{margin-bottom:18px}
 
     <h3 class="h">主な活動</h3>
     <div class="chips">
-      <span class="chip">「日々下関」主宰・編集</span>
-      <span class="chip">梓書店の運営協力・移動販売「BOOKSTAND AZUSA」</span>
-      <span class="chip">関門カイギ 実行委員会</span>
-      <span class="chip">グリーンバード下関チーム 副リーダー</span>
+      <a class="chip" href="https://www.instagram.com/hibishimonoseki/" target="_blank" rel="noopener">「日々下関」主宰・編集</a>
+      <a class="chip" href="https://www.instagram.com/azusashoten_karato/" target="_blank" rel="noopener">梓書店の運営協力・移動販売「BOOKSTAND AZUSA」</a>
+      <a class="chip" href="https://www.instagram.com/kanmon_kaigi/" target="_blank" rel="noopener">関門カイギ 実行委員会</a>
+      <a class="chip" href="https://www.instagram.com/greenbird_shimonoseki/" target="_blank" rel="noopener">グリーンバード下関チーム 副リーダー</a>
     </div>
 
     <h3 class="h">市の計画づくりにも</h3>
@@ -301,11 +303,13 @@ footer .links{margin-bottom:18px}
     <div class="eyebrow">MEDIA</div>
     <h2 class="round">講演・メディア掲載</h2>
     <figure class="tv"><img src="img/tv.jpg" alt="テレビ番組で「日々下関」の活動について話す日下まりあ" loading="lazy"><figcaption>テレビ出演の様子</figcaption></figure>
-    <div class="mcard"><span class="tag">2023</span><div><h4>民間放送教育協会主催　テレビのチカラ 中部・北陸・関・中国地区大会 2023 山口</h4><p>パネリスト</p></div></div>
-    <div class="mcard"><span class="tag">新聞</span><div><h4>毎日新聞「“下関愛”広げたい　会社員で市の総合計画審委員・日下まりあさん　日常風景や情報、SNS発信　／山口」</h4><p>掲載</p></div></div>
-    <div class="mcard"><span class="tag">2024.11</span><div><h4>月刊事業構想 2024年11月号</h4><p>学生と地元企業による共創コミュニティ「YAMAGUCHIEERS!!」企画主導（初年度立ち上げ）</p></div></div>
-    <div class="mcard"><span class="tag">2025春</span><div><h4>山口新聞 リレーエッセイ「東流西流」</h4><p>執筆</p></div></div>
-    <div class="mcard"><span class="tag">冊子</span><div><h4>山口フィナンシャルグループ ブランドコミュニケーションブック「YMfg」vol.14</h4><p>「５つの顔で下関を束ねる 日下まりあの街づくり」</p></div></div>
+    <a class="mcard" href="https://www.minkyo.or.jp/convention/regional/2023yamaguchi/" target="_blank" rel="noopener"><span class="tag">2023年9月｜登壇</span><div><h4>民間放送教育協会主催　テレビのチカラ 中部・北陸・関・中国地区大会 2023 山口</h4><p>パネリスト</p><p class="mlink">内容を見る</p></div></a>
+    <a class="mcard" href="https://mainichi.jp/articles/20241124/ddl/k35/040/126000c" target="_blank" rel="noopener"><span class="tag">2024年11月｜新聞</span><div><h4>毎日新聞「“下関愛”広げたい　会社員で市の総合計画審委員・日下まりあさん　日常風景や情報、SNS発信　／山口」</h4><p>掲載</p><p class="mlink">内容を見る</p></div></a>
+    <a class="mcard" href="https://www.projectdesign.jp/articles/c3dd9eaa-6ab3-4306-8c50-2753a6f79fa7" target="_blank" rel="noopener"><span class="tag">2024年11月｜雑誌掲載</span><div><h4>月刊事業構想 2024年11月号</h4><p>学生と地元企業による共創コミュニティ「YAMAGUCHIEERS!!」企画主導（初年度立ち上げ）</p><p class="mlink">内容を見る</p></div></a>
+    <a class="mcard" href="https://www.city.shimonoseki.lg.jp/uploaded/attachment/85219.pdf" target="_blank" rel="noopener"><span class="tag">2025年4月｜市報掲載</span><div><h4>特集 第3次下関市総合計画</h4><p class="mlink">内容を見る</p></div></a>
+    <a class="mcard" href="https://yama.minato-yamaguchi.co.jp/topics/touryuseiryu/author.php?year=2025&amp;author=%E6%97%A5%E4%B8%8B%E3%81%BE%E3%82%8A%E3%81%82%E3%81%95%E3%82%93" target="_blank" rel="noopener"><span class="tag">2025年春｜新聞掲載</span><div><h4>山口新聞 リレーエッセイ「東流西流」</h4><p>執筆</p><p class="mlink">内容を見る</p></div></a>
+    <a class="mcard" href="https://www.city.shimonoseki.lg.jp/uploaded/life/134953_335754_misc.pdf" target="_blank" rel="noopener"><span class="tag">2025年9月｜登壇</span><div><h4>令和7年度下関市社会教育振興大会 パネルディスカッション</h4><p class="mlink">内容を見る</p></div></a>
+    <a class="mcard" href="https://www.ymfg.co.jp/brand/magazine/pdf/vol14.pdf" target="_blank" rel="noopener"><span class="tag">2026年5月｜冊子掲載</span><div><h4>山口フィナンシャルグループ ブランドコミュニケーションブック「YMfg」vol.14</h4><p>「５つの顔で下関を束ねる 日下まりあの街づくり」</p><p class="mlink">内容を見る</p></div></a>
     <p class="small" style="margin-top:20px">ほか</p>
   </div>
 </section>
@@ -320,7 +324,7 @@ footer .links{margin-bottom:18px}
     <div class="eyebrow">THEMES</div>
     <h2 class="round">日下まりあが掲げるテーマ</h2>
 
-    <div class="theme"><img src="img/t1.jpg" alt=""><div class="tx">
+    <div class="theme"><img src="img/t1.jpg?v=20261130" alt="ロンドンバスの前に立つ子ども"><div class="tx">
       <div class="no">THEME 01</div><h3 class="round">若者が住み続けたくなる下関に</h3>
 <div class="sub"><h4 class="round">下関を知り、好きになるきっかけを。</h4><p>子どもたちが地元の魅力を見つけ、「下関はこんなまち！」と自分の言葉で語れるように。その経験が子どもたち自身の自信になり、下関の魅力が市内外に伝わるきっかけにもなると考えています。地元に住み続けても、市外に出ても、下関に愛着を持ち、つながり続けられる次世代を育みます。</p><ul class="chk"><li>子どもの頃から地元の観光を楽しめる機会づくり（子育て世帯の観光・公共施設利用の支援など）</li><li>下関を題材にした探究学習の充実</li><li>学校・大学と地元企業が連携したプロジェクトや研究の推進</li></ul></div>
 <div class="sub"><h4 class="round">住み続けるにも、戻るにも、仕事と住まいの選択肢を。</h4><p>下関を離れた理由や戻ったきっかけ、いま下関で暮らす若者が感じている課題を知るところから。若い女性が仕事を選び、働き続けるうえで感じている課題にも耳を傾けます。若者の転出・Ｕターンの実態を把握し、仕事や住まい、日々の暮らしに関する政策に生かします。</p><ul class="chk"><li>地元の進学先や就職先の情報発信と、地元企業の新卒採用支援強化</li><li>市外に住む下関出身者とのつながりづくりと、Ｕターンの後押し</li><li>空き家の改修・活用などによる中心市街地での住まいの選択肢の拡充</li><li>公共交通の利便性の維持</li><li>仕事と子育て・介護を両立しやすい環境づくり</li></ul></div>
@@ -331,7 +335,11 @@ footer .links{margin-bottom:18px}
       <div class="no">THEME 02</div><h3 class="round">市民が誇れる下関に</h3>
 <div class="sub"><h4 class="round">このまちの誇りが、どこからでも感じられるように。</h4><p>歩道にはみ出した雑草や、傷んだ路面。美しい景観や観光地のすぐそばで、残念な光景がたくさんあるのが今の下関です。道路や歩道の安全はもちろん、バリアフリーにも配慮したアクセスを各地に広げたいです。</p><p>また、市のウェブサイトやパンフレット、まちなかの案内表示にも、下関の何を大切にし、どう伝えたいのかが一貫して表れるように。街並みと広報の両方から、このまちを大事にする気持ちが伝わる下関を目指します。</p><ul class="chk"><li>道路や歩道の除草・補修、植え込みや公共空間の日常的な手入れ</li><li>安全性と景観の維持、市内各所でのバリアフリーの推進</li><li>市の広報物・観光情報・案内表示で、伝える内容やデザインの方針をそろえ、情報を探しやすく、伝わりやすく</li></ul></div>
 <div class="sub"><h4 class="round">駅前のこれからを、みんなで面白く。</h4><p>通勤や通学、買い物などの日常の通過点、また観光の入口でもある下関駅。大丸下関店の閉店後、市民が駅前に望むものは何でしょうか。人生の節目節目で出番のあった百貨店が途絶えてもなお、人々が文化を感じながら集いたくなる場所を駅前につくりたい。既存の駅前機能を維持・発展させるために、その将来像について市民一体となって検討できるよう働きかけます。</p><p class="arrow">下関駅に限らず、学生利用の多い幡生駅や、新幹線駅でもある新下関駅などの主要各駅が老朽化や駅機能の縮小に直面しています。利用者のニーズに合った駅の刷新に尽力します。</p><p class="arrow">主要駅と市内各所や観光地とのアクセスについても検討し、特に、下関駅前・唐戸間のエリア連携を強化。市の顔となる下関駅前から、観光・商業に至るまで、賑わいある地域づくりに貢献し、観光客だけでなく市民にとっても楽しい中心市街地となるよう進めます。</p><ul class="chk"><li>大丸下関店の閉店後の活用について、市民が参画できる検討の場づくり</li><li>駅と駅機能の見直し、ニーズに合った駅づくり</li><li>観光客だけでなく市民にとっても楽しい中心市街地となるためのアクセス強化</li></ul></div>
-<div class="sub"><h4 class="round">市民も企業も！ 日常的な「パブコメ」を市政へ</h4><p>日々の暮らしや事業の中で感じる「こうなったらいいのに」を、市の計画が決まる前に届ける。パブリックコメント（パブコメ）を、もっと身近なものにしたいです。市民や地元企業と一緒に計画案を読み解く役割を果たし、自分たちの暮らしや仕事にどう関わるのかを話し、それぞれが自分の言葉で意見を出せるよう後押し・機会提供していきます。</p><p>「パブコメって何？」このパブリックコメントに意見しやすくする工夫、市の考え方や計画策定段階・実行中の政策について、市民間でも議論できるようなわかりやすい情報の提供を行っていく必要があると考えます。市民が事業を提案し、その検討状況を知る仕組みづくりについて、探究してまいります。</p><ul class="chk"><li>「パブコメしようぜ」を通じて、市民や地元企業が計画案を一緒に読み、意見を出せる機会づくり</li></ul></div>
+    </div></div>
+
+    <div class="theme"><div class="tx">
+      <div class="no">THEME 03</div><h3 class="round">市民も企業も！ 日常的な「パブコメ」を市政へ。</h3>
+<div class="sub"><p>日々の暮らしや事業の中で感じる「こうなったらいいのに」を、市の計画が決まる前に届ける。パブリックコメント（パブコメ）を、もっと身近なものにしたいです。市民や地元企業と一緒に計画案を読み解く役割を果たし、自分たちの暮らしや仕事にどう関わるのかを話し、それぞれが自分の言葉で意見を出せるよう後押し・機会提供していきます。</p><p>「パブコメって何？」このパブリックコメントに意見しやすくする工夫、市の考え方や計画策定段階・実行中の政策について、市民間でも議論できるようなわかりやすい情報の提供を行っていく必要があると考えます。市民が事業を提案し、その検討状況を知る仕組みづくりについて、探究してまいります。</p><ul class="chk"><li>「パブコメしようぜ」を通じて、市民や地元企業が計画案を一緒に読み、意見を出せる機会づくり</li></ul></div>
 <aside class="pcbox"><div class="pct round">パブコメ（パブリックコメント）って？</div>
 <p>パブコメ（パブリックコメント）は、国や県、地方自治体などの行政が計画や条例などを決める前（計画案の段階）に、その案を公表し、市民に意見を募集し内容を見直すための仕組みです。</p>
 <p>たとえば、市の公共交通の計画案を読んで、路線バスの減便に課題を感じていたら、その改善に取り組んでほしいと伝えることができます。パブコメでは、伝えた意見が必ず市へ届き、検討されます。そして市が意見をどのように扱ったかが公表されます（計画や条例に直接取り込まれる＝修正として反映されるか、意見として受け止められ、今後の政策に生かすかなど）。</p>
@@ -349,7 +357,7 @@ footer .links{margin-bottom:18px}
   <div class="wrap">
     <img class="hibi-photo" src="img/hibi.jpg" alt="公園の手すりにもたれる日下まりあ">
     <div class="hibi-head">
-      <img class="hibi-logo" src="img/hibi-logo.png" alt="日々下関 ロゴ">
+      <img class="hibi-logo" src="img/hibi-logo.png?v=20261130" alt="日々下関 ロゴ">
       <div>
         <div class="eyebrow">HIBI SHIMONOSEKI</div>
         <h2 class="round">「日々下関」</h2>
@@ -366,14 +374,14 @@ footer .links{margin-bottom:18px}
     <div class="acts">
       <h3 class="round">これまでの活動から</h3>
       <div class="act-grid">
-        <figure class="wide"><img src="img/act1.jpg" alt="緑のビブスを着て商店街を清掃しながら歩く日下まりあ" loading="lazy"><figcaption>まちの清掃活動（green bird）</figcaption></figure>
-        <figure><img src="img/act2.jpg" alt="マイクを持ってトークする日下まりあ" loading="lazy"><figcaption>green bird キックオフでのトーク</figcaption></figure>
-        <figure><img src="img/act3.jpg" alt="ワークショップの意見をまとめたグラフィックレコーディング" loading="lazy"><figcaption>まちを語るワークショップ</figcaption></figure>
+        <figure class="wide"><img src="img/act1.jpg" alt="緑のビブスを着て商店街を清掃しながら歩く日下まりあ" loading="lazy"><figcaption>まちなかゴミ拾い（greenbird 下関チーム）</figcaption></figure>
+        <figure><img src="img/act2.jpg?v=20261130" alt="マイクを持ち手を挙げて進行する日下まりあ" loading="lazy"><figcaption>Call for Action! 2026 司会進行</figcaption></figure>
+        <figure><img src="img/act3.jpg" alt="ワークショップの意見をまとめたグラフィックレコーディング" loading="lazy"><figcaption>しものせき茶山塾 トークイベントでのグラレコ</figcaption></figure>
         <figure><img src="img/act4.jpg" alt="会場で講演する日下まりあ" loading="lazy"><figcaption>講演・登壇</figcaption></figure>
         <figure><img src="img/act5.jpg" alt="ステージでマイクを持ち話す日下まりあ" loading="lazy"><figcaption>イベントでのステージ</figcaption></figure>
-        <figure><img src="img/act6.jpg" alt="紅葉の公園で開かれたマルシェに立つ日下まりあ" loading="lazy"><figcaption>まちのマルシェ・イベント</figcaption></figure>
-        <figure><img src="img/act7.jpg" alt="公園で本の出店をする日下まりあ" loading="lazy"><figcaption>公園での出店</figcaption></figure>
-        <figure class="wide"><img src="img/act8.jpg?v=20261128b" alt="清掃活動のあと、仲間との集合写真を自撮りする日下まりあ" loading="lazy"><figcaption>清掃活動の仲間と</figcaption></figure>
+        <figure><img src="img/act6.jpg" alt="紅葉の公園で開かれたマルシェに立つ日下まりあ" loading="lazy"><figcaption>長府苑にて古本市を企画運営</figcaption></figure>
+        <figure><img src="img/act7.jpg" alt="公園で本の出店をする日下まりあ" loading="lazy"><figcaption>梓書店 移動販売「BOOKSTAND AZUSA」</figcaption></figure>
+        <figure class="wide"><img src="img/act8.jpg?v=20261128b" alt="清掃活動のあと、仲間との集合写真を自撮りする日下まりあ" loading="lazy"><figcaption>greenbird 参加者のみなさんと</figcaption></figure>
       </div>
     </div>
   </div>
