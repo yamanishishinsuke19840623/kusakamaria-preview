@@ -115,6 +115,20 @@ h3.h{font-size:19px;margin:44px 0 18px}
 .theme p.d{font-size:17px}
 .theme .src{color:var(--sub);font-size:12px;line-height:1.6;margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
 .theme .src a{color:var(--sub)}
+.theme .sub{margin-top:26px;padding-top:22px;border-top:1px dashed var(--line)}
+.theme h3+.sub{margin-top:4px;border-top:0;padding-top:0}
+.theme h4{font-size:19px;color:var(--teal);margin:0 0 8px;line-height:1.5}
+.theme .sub p{font-size:16px;margin:0 0 10px}
+.theme .sub p.arrow{padding-left:1.2em;text-indent:-1.2em}
+.theme .sub p.arrow::before{content:"";display:inline-block;width:0;height:0;border-left:8px solid var(--orange);border-top:5px solid transparent;border-bottom:5px solid transparent;margin-right:.45em;vertical-align:.1em}
+.theme ul.chk{list-style:none;padding:14px 18px;margin:8px 0 0;background:var(--pale);border-radius:14px}
+.theme ul.chk li{position:relative;padding-left:1.6em;font-size:15px;line-height:1.7;margin:4px 0}
+.theme ul.chk li::before{content:"";position:absolute;left:.15em;top:.45em;width:.85em;height:.45em;border-left:2.5px solid var(--teal);border-bottom:2.5px solid var(--teal);transform:rotate(-45deg)}
+.pcbox{margin-top:26px;background:var(--note);border-radius:18px;padding:20px 22px;font-size:14.5px;line-height:1.8}
+.pcbox .pct{font-weight:800;color:#8a5a00;font-size:16px;margin-bottom:6px}
+.pcbox p{margin:0 0 8px}
+.pcbox ul{margin:4px 0 10px;padding-left:1.3em}
+.tnote{font-size:15px;color:var(--sub);background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin-top:6px}
 /* hibi */
 .hibi-photo{border-radius:28px;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;margin-bottom:40px}
 .hibi-head{display:flex;align-items:center;gap:22px;margin-bottom:28px}
@@ -158,7 +172,7 @@ footer .links{margin-bottom:18px}
 <header>
   <div class="wrap">
     <a class="logo round" href="#top">日下まりあ</a>
-    <nav><a href="#message">ご報告</a><a href="#profile">プロフィール</a><a href="#themes">5つのテーマ</a><a href="#supporters">サポーター</a></nav>
+    <nav><a href="#message">ご報告</a><a href="#profile">プロフィール</a><a href="#themes">テーマ</a><a href="#supporters">サポーター</a></nav>
   </div>
 </header>
 
@@ -277,38 +291,31 @@ footer .links{margin-bottom:18px}
 
 <section id="themes">
   <div class="wrap">
-    <div class="eyebrow">5 THEMES</div>
-    <h2 class="round">日下まりあの5つのテーマ</h2>
+    <div class="eyebrow">THEMES</div>
+    <h2 class="round">日下まりあが掲げるテーマ</h2>
 
     <div class="theme"><img src="img/t1.jpg" alt=""><div class="tx">
-      <div class="no">THEME 01</div><h3 class="round">若者が出ていかないまち</h3>
-      <div class="num">年1,236人</div><div class="cap">2023年の転出超過（転出が転入を上回る人数）。2019年から5年続けて転出超過</div>
-      <p class="d">Uターン相談と仕事のマッチングを一体で。市の「若者の社会減ゼロ」目標を前に進めます。</p>
-      <p class="src">出典：<a href="https://www.city.shimonoseki.lg.jp/uploaded/attachment/85710.pdf" target="_blank" rel="noopener">下関市人口ビジョン（令和6年度改訂版）</a>8ページ（元データ：総務省「住民基本台帳人口移動報告」）</p></div></div>
+      <div class="no">THEME 01</div><h3 class="round">若者が住み続けたくなる下関に</h3>
+<div class="sub"><h4 class="round">下関を知り、好きになるきっかけを。</h4><p>子どもたちが地元の魅力を見つけ、「下関はこんなまち！」と自分の言葉で語れるように。その経験が子どもたち自身の自信になり、下関の魅力が市内外に伝わるきっかけにもなると考えています。地元に住み続けても、市外に出ても、下関に愛着を持ち、つながり続けられる次世代を育みます。</p><ul class="chk"><li>子どもの頃から地元の観光を楽しめる機会づくり（子育て世帯の観光・公共施設利用の支援など）</li><li>下関を題材にした探究学習の充実</li><li>学校・大学と地元企業が連携したプロジェクトや研究の推進</li></ul></div>
+<div class="sub"><h4 class="round">住み続けるにも、戻るにも、仕事と住まいの選択肢を。</h4><p>下関を離れた理由や戻ったきっかけ、いま下関で暮らす若者が感じている課題を知るところから。若い女性が仕事を選び、働き続けるうえで感じている課題にも耳を傾けます。若者の転出・Ｕターンの実態を把握し、仕事や住まい、日々の暮らしに関する政策に生かします。</p><ul class="chk"><li>地元の進学先や就職先の情報発信と、地元企業の新卒採用支援強化</li><li>市外に住む下関出身者とのつながりづくりと、Ｕターンの後押し</li><li>空き家の改修・活用などによる中心市街地での住まいの選択肢の拡充</li><li>公共交通の利便性の維持</li><li>仕事と子育て・介護を両立しやすい環境づくり</li></ul></div>
+<div class="sub"><h4 class="round">やってみたいことをかたちにし、声を届けられる場を。</h4><p>学生や若手社会人など、若い世代が市の審議会や協議会に参加し、自分たちの意見を届けられる機会を広げたいです。若者同士が出会い、自分たちで企画を試せる場を増やすとともに、市や地域の話し合いに参加し、提案できる環境づくりを進めます。</p><ul class="chk"><li>市の審議会や協議会への若い世代の参加や、若者同士が話し合い、提案できる場づくり（「下関若者会議」を発足させ、市内企業若手社員や公募による若手フリーランス等で構成するなど）</li><li>市内に住む若者の交流機会づくり</li><li>若者が企画する地域活動への支援</li><li>イベントや活動に使える公共施設・会場・舞台の活用</li></ul></div>
+    </div></div>
 
-    <div class="theme"><img src="img/t2.jpg" alt=""><div class="tx">
-      <div class="no">THEME 02</div><h3 class="round">市政の見える化</h3>
-      <div class="num">約20%</div><div class="cap">2023年市議選・20代の投票率（20.18%。全体は42.33%）</div>
-      <p class="d">パブリックコメントと議会の発信を、もっと分かりやすく。まず「見える」ことから、参加は始まります。</p>
-      <p class="src">出典：<a href="https://www.city.shimonoseki.lg.jp/soshiki/118/126270.html" target="_blank" rel="noopener">下関市選挙管理委員会「選挙の記録 令和5・6年版」</a>（下関市議会議員一般選挙 年代別投票者数）</p></div></div>
+    <div class="theme"><img src="img/t2.jpg" alt="" loading="lazy"><div class="tx">
+      <div class="no">THEME 02</div><h3 class="round">市民が誇れる下関に</h3>
+<div class="sub"><h4 class="round">このまちの誇りが、どこからでも感じられるように。</h4><p>歩道にはみ出した雑草や、傷んだ路面。美しい景観や観光地のすぐそばで、残念な光景がたくさんあるのが今の下関です。道路や歩道の安全はもちろん、バリアフリーにも配慮したアクセスを各地に広げたいです。</p><p>また、市のウェブサイトやパンフレット、まちなかの案内表示にも、下関の何を大切にし、どう伝えたいのかが一貫して表れるように。街並みと広報の両方から、このまちを大事にする気持ちが伝わる下関を目指します。</p><ul class="chk"><li>道路や歩道の除草・補修、植え込みや公共空間の日常的な手入れ</li><li>安全性と景観の維持、市内各所でのバリアフリーの推進</li><li>市の広報物・観光情報・案内表示で、伝える内容やデザインの方針をそろえ、情報を探しやすく、伝わりやすく</li></ul></div>
+<div class="sub"><h4 class="round">駅前のこれからを、みんなで面白く。</h4><p>通勤や通学、買い物などの日常の通過点、また観光の入口でもある下関駅。大丸下関店の閉店後、市民が駅前に望むものは何でしょうか。人生の節目節目で出番のあった百貨店が途絶えてもなお、人々が文化を感じながら集いたくなる場所を駅前につくりたい。既存の駅前機能を維持・発展させるために、その将来像について市民一体となって検討できるよう働きかけます。</p><p class="arrow">下関駅に限らず、学生利用の多い幡生駅や、新幹線駅でもある新下関駅などの主要各駅が老朽化や駅機能の縮小に直面しています。利用者のニーズに合った駅の刷新に尽力します。</p><p class="arrow">主要駅と市内各所や観光地とのアクセスについても検討し、特に、下関駅前・唐戸間のエリア連携を強化。市の顔となる下関駅前から、観光・商業に至るまで、賑わいある地域づくりに貢献し、観光客だけでなく市民にとっても楽しい中心市街地となるよう進めます。</p><ul class="chk"><li>大丸下関店の閉店後の活用について、市民が参画できる検討の場づくり</li><li>駅と駅機能の見直し、ニーズに合った駅づくり</li><li>観光客だけでなく市民にとっても楽しい中心市街地となるためのアクセス強化</li></ul></div>
+<div class="sub"><h4 class="round">市民も企業も！ 日常的な「パブコメ」を市政へ</h4><p>日々の暮らしや事業の中で感じる「こうなったらいいのに」を、市の計画が決まる前に届ける。パブリックコメント（パブコメ）を、もっと身近なものにしたいです。市民や地元企業と一緒に計画案を読み解く役割を果たし、自分たちの暮らしや仕事にどう関わるのかを話し、それぞれが自分の言葉で意見を出せるよう後押し・機会提供していきます。</p><p>「パブコメって何？」このパブリックコメントに意見しやすくする工夫、市の考え方や計画策定段階・実行中の政策について、市民間でも議論できるようなわかりやすい情報の提供を行っていく必要があると考えます。市民が事業を提案し、その検討状況を知る仕組みづくりについて、探究してまいります。</p><ul class="chk"><li>「パブコメしようぜ」を通じて、市民や地元企業が計画案を一緒に読み、意見を出せる機会づくり</li></ul></div>
+<aside class="pcbox"><div class="pct round">パブコメ（パブリックコメント）って？</div>
+<p>パブコメ（パブリックコメント）は、国や県、地方自治体などの行政が計画や条例などを決める前（計画案の段階）に、その案を公表し、市民に意見を募集し内容を見直すための仕組みです。</p>
+<p>たとえば、市の公共交通の計画案を読んで、路線バスの減便に課題を感じていたら、その改善に取り組んでほしいと伝えることができます。パブコメでは、伝えた意見が必ず市へ届き、検討されます。そして市が意見をどのように扱ったかが公表されます（計画や条例に直接取り込まれる＝修正として反映されるか、意見として受け止められ、今後の政策に生かすかなど）。</p>
+<p>日下まりあ（ローカルメディア・プロジェクト「日々下関」）は、これまでに次の5つに対しパブリックコメントに参加しました。</p>
+<ul><li>第３次下関市総合計画</li><li>観光（下関市観光交流ビジョン（2025-2029）（案））</li><li>公共交通（下関市地域公共交通計画（原案））</li><li>魚食の普及（下関市魚食の普及推進に関する条例（仮称）素案）</li><li>空き家対策（下関市空家等対策計画（案））</li></ul>
+<p>また市民のみなさんの参加を後押しすべく、解説や各分野の関係者、若者を招いてみんなでパブコメを書いてみるワークショップなどを企画・開催しました。第３次下関市総合計画においては、公募の審議委員を務め、その普及や未来像の構想に尽力しています（第２次に比べ、パブコメ意見数および若者の参画増加）。</p></aside>
+<div class="sub"><h4 class="round">市民の暮らしと行動を知り、市政の改善につなげる。</h4><p>ふだんの買い物や通勤通学・通院等に、どんな交通手段を使っているか。市内の催しに行きたいと思っても、時間や移動手段が合わず、見送ることはあるか。子育てや介護の支援が必要になったとき、どこで情報を探し、実際に相談や利用につながったか。公共施設や観光地の利用・訪問頻度はどの程度か。</p><p>市民実感調査を一歩深め、日々どう行動しているか、したいことを諦めたとしたら何が理由だったのか、どんなことを市に望んでいるのか（ニーズ）まで把握したいです。世代や住む地域による違いを見ながら、公共交通機関の時間帯や、施設利用方法、支援制度の知らせ方や手続きの改善を提案します。</p><ul class="chk"><li>市民実感調査で、公共施設の利用頻度や市の制度の認知度、利用しない理由を把握</li><li>世代や地域ごとの違いを見ながら、公共施設の運営や制度の案内・手続きの改善に活用</li></ul></div>
+    </div></div>
 
-    <div class="theme"><img src="img/t3.jpg" alt=""><div class="tx">
-      <div class="no">THEME 03</div><h3 class="round">空き家を「場」に変える</h3>
-      <div class="num">26,490戸・19.1%</div><div class="cap">市内の空き家数と空き家率（2023年住宅・土地統計調査）</div>
-      <p class="d">残置物の課題を解決し、創業・移住とのマッチングで、空き家を次の挑戦の舞台に。</p>
-      <p class="src">出典：総務省「令和5年住宅・土地統計調査」（<a href="https://www.pref.yamaguchi.lg.jp/uploaded/attachment/191705.pdf" target="_blank" rel="noopener">山口県 確報集計結果の概要</a>）</p></div></div>
-
-    <div class="theme"><img src="img/t4.jpg" alt=""><div class="tx">
-      <div class="no">THEME 04</div><h3 class="round">生活交通を守る</h3>
-      <div class="num">263人 → 229人</div><div class="cap">サンデン交通の運転手数（2019年→2024年）</div>
-      <p class="d">「終バスが早まる」現実に、利用者目線の点検を。車がなくても暮らせる安心を。</p>
-      <p class="src">出典：<a href="https://www.city.shimonoseki.lg.jp/uploaded/life/127686_300314_misc.pdf" target="_blank" rel="noopener">下関市「下関市地域公共交通計画（原案）の概要」</a>（令和7年1月）10ページ</p></div></div>
-
-    <div class="theme"><img src="img/t5.jpg" alt=""><div class="tx">
-      <div class="no">THEME 05</div><h3 class="round">教育 × 地域</h3>
-      <p class="d">子どもたちが地域の大人と出会い、このまちを自信を持って語れるように。学校の探究学習と、地域の事業者・人をつなぎます。</p></div></div>
-
-    <p class="small">数字は2026年11月時点で確認した公開データです。出典は各テーマの下に記載しています。</p>
+    <p class="tnote">※これらの考えは、私が下関出身在住・27歳・女性という当事者性を持って、今伝えられること・等身大の言葉です。でもこれから先、もっといろんな声を聞いて、拾って、今の私にはまだ持てていない視点も、届けられる人にならなくてはいけないと思っています。みなさんの当事者意識を、ぜひお聞かせください。</p>
   </div>
 </section>
 
